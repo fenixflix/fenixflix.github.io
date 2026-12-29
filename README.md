@@ -1,37 +1,53 @@
-# Fênix Flix — página "Em breve"
+# Fênix Flix — site oficial
 
-Página **“Em breve”** da **Fênix Flix**, publicada em dois endereços com o mesmo
-conteúdo:
+Página única e estática do add-on **Fênix Flix** para Kodi (Team Fênix), publicada em
+**https://teamfenix.duckdns.org/** e espelhada em **https://fenixflix.github.io/**.
 
-- **https://teamfenix.duckdns.org/** — endereço oficial (domínio personalizado
-  configurado no repositório [`fenixflix/site`](https://github.com/fenixflix/site)).
-- **https://fenixflix.github.io/** — endereço reservado no GitHub Pages
-  (repositório [`fenixflix/fenixflix.github.io`](https://github.com/fenixflix/fenixflix.github.io)).
-
-O **Fênix Tube** (site de vídeos, tema Firebrick) fica em um repositório
-separado:
-
-- Site: https://fenixtube.duckdns.org/ (repositório
-  [`fenixtube/fenixtube.github.io`](https://github.com/fenixtube/fenixtube.github.io))
-- Add-on Fênix Flix para Kodi (repositório separado, não afetado):
-  https://fenixflix.github.io/team-fenix/
-
-> Importante: o domínio personalizado fica em um repositório de projeto
-> (`fenixflix/site`), e não no repositório `fenixflix/fenixflix.github.io`.
-> Assim, o endereço do add-on em `/team-fenix/` continua exatamente igual.
+Tema **Firebrick** (`#B22222`, `#8B0000`, `#E53935` sobre fundo escuro), sem
+dependências externas, sem rastreadores e sem scripts de terceiros.
 
 ## Estrutura
 
-```text
+```
 .
-├── CNAME               # teamfenix.duckdns.org (somente no repositório fenixflix/site)
-├── index.html          # página "Em breve" (HTML + CSS inline, sem dependências)
-├── favicon.svg         # marca da Fênix Flix (Firebrick)
-├── assets/og-image.png
-├── .nojekyll
-└── README.md
+├── index.html              # página completa (hero, sobre, recursos, instalação, comunidade, aviso)
+├── favicon.png             # ícone do site
+├── apple-touch-icon.png    # ícone para iOS
+├── robots.txt / sitemap.xml
+├── assets/
+│   ├── css/site.css        # estilos (responsivo, acessível, modo de movimento reduzido)
+│   ├── js/site.js          # menu móvel, cabeçalho ao rolar e animação de entrada
+│   └── img/
+│       ├── fenix-banner.jpg    # arte larga FÊNIX (hero)
+│       ├── team-fenix.jpg      # arte quadrada TEAM FÊNIX
+│       ├── emblem.jpg          # emblema recortado (marca e rodapé)
+│       ├── about-kodi.webp     # imagem do Kodi (seção "O que é")
+│       └── og-image.png        # imagem de compartilhamento (1200×630)
+├── CNAME                   # apenas no repositório fenixflix/site
+└── .nojekyll               # evita o processamento Jekyll no GitHub Pages
 ```
 
-Para atualizar esta página, edite `index.html` (e os demais arquivos) e envie o
-commit para a branch `main` dos dois repositórios. O GitHub Pages publica a
-alteração em até 2 minutos.
+## Links usados na página
+
+- Repositório Team Fênix: https://fenixflix.github.io/team-fenix/
+- Download do repositório: https://fenixflix.github.io/team-fenix/repository.teamfenix/repository.teamfenix-1.0.0.zip
+- Fênix Tube: https://fenixtube.duckdns.org/
+- WhatsApp: https://wa.me/551133673420
+- Telegram: https://t.me/addonfenixflix
+
+## Pré-visualizar localmente
+
+```powershell
+python -m http.server 8140
+# abra http://127.0.0.1:8140/
+```
+
+## Publicação
+
+O site é publicado em dois repositórios com o mesmo conteúdo:
+
+- `fenixflix/site` — serve **https://teamfenix.duckdns.org/** (possui `CNAME`).
+- `fenixflix/fenixflix.github.io` — espelho em **https://fenixflix.github.io/** (sem `CNAME`).
+
+O aviso legal da página informa que o add-on não hospeda arquivos e não é afiliado ao
+Kodi, à Team Kodi ou à XBMC Foundation.
