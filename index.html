@@ -1,85 +1,777 @@
 <!doctype html>
-<html lang="pt-BR" data-theme="dark">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <title>Fênix Tube — Vídeos que acendem</title>
-    <meta name="description" content="Fênix Tube — o canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
-    <meta name="author" content="Fênix Flix">
-    <meta name="theme-color" content="#0b0b0f">
-    <meta name="color-scheme" content="dark light">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Fênix Tube">
-    <meta property="og:title" content="Fênix Tube — Vídeos que acendem">
-    <meta property="og:description" content="O canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
-    <meta property="og:url" content="https://fenixflix.github.io/">
-    <meta property="og:image" content="https://fenixflix.github.io/assets/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Fênix Tube — Vídeos que acendem.">
-    <meta property="og:locale" content="pt_BR">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Fênix Tube — Vídeos que acendem">
-    <meta name="twitter:description" content="O canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
-    <meta name="twitter:image" content="https://fenixflix.github.io/assets/og-image.png">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-    <link rel="stylesheet" href="/assets/css/base.css">
-    <link rel="stylesheet" href="/assets/css/public.css">
-    <link rel="stylesheet" href="/assets/css/studio.css">
-    <script>
-      (function () {
-        try {
-          var theme = localStorage.getItem('ft_theme');
-          document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
-        } catch (e) {
-          document.documentElement.dataset.theme = 'dark';
-        }
-      })();
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Fênix Tube",
-        "url": "https://fenixflix.github.io/",
-        "description": "O canal de vídeos de Fênix Flix.",
-        "inLanguage": "pt-BR",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://fenixflix.github.io/resultados?q={search_term_string}",
-          "query-input": "required name=search_term_string"
-        }
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Em breve • Fênix Flix</title>
+  <meta name="description" content="O novo site da Fênix Flix está chegando. Enquanto isso, assista aos vídeos no Fênix Tube e conheça o add-on Fênix Flix para Kodi.">
+  <meta name="author" content="Fênix Flix">
+  <meta name="theme-color" content="#090909">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fênix Flix">
+  <meta property="og:title" content="Em breve • Fênix Flix">
+  <meta property="og:description" content="Estamos preparando o novo site da Fênix Flix. Enquanto isso, assista aos vídeos no Fênix Tube.">
+  <meta property="og:url" content="https://fenixflix.github.io/">
+  <meta property="og:image" content="https://fenixflix.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Fênix Flix — Em breve.">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Em breve • Fênix Flix">
+  <meta name="twitter:description" content="Estamos preparando o novo site da Fênix Flix. Enquanto isso, assista aos vídeos no Fênix Tube.">
+  <meta name="twitter:image" content="https://fenixflix.github.io/assets/og-image.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #090909;
+      --surface: rgba(22, 22, 22, 0.82);
+      --surface-2: #1b1b1b;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #ffffff;
+      --text-2: #d0d0d0;
+      --muted: #a3a3a3;
+      --faint: #7a7a7a;
+      --firebrick: #b22222;
+      --firebrick-dark: #8b0000;
+      --firebrick-bright: #e53935;
+      --gradient: linear-gradient(135deg, #d33834 0%, #b22222 55%, #8b0000 100%);
+      --gradient-text: linear-gradient(135deg, #ff9a93 0%, #ee5a52 48%, #d33834 100%);
+      --font: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      overflow-x: hidden;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(1100px 620px at 84% -10%, rgba(178, 34, 34, 0.26), transparent 62%),
+        radial-gradient(900px 560px at -8% 108%, rgba(139, 0, 0, 0.2), transparent 60%);
+      background-attachment: fixed;
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--firebrick-bright);
+      outline-offset: 3px;
+      border-radius: 10px;
+    }
+
+    .backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .backdrop__grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
+      background-size: 56px 56px;
+      -webkit-mask-image: radial-gradient(900px 560px at 62% 36%, #000 12%, transparent 82%);
+      mask-image: radial-gradient(900px 560px at 62% 36%, #000 12%, transparent 82%);
+    }
+
+    .backdrop__glow {
+      position: absolute;
+      top: -260px;
+      right: -180px;
+      width: 760px;
+      height: 760px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(178, 34, 34, 0.36) 0%, rgba(139, 0, 0, 0.14) 42%, transparent 70%);
+      filter: blur(8px);
+    }
+
+    .backdrop__flame {
+      position: absolute;
+      right: -70px;
+      bottom: -120px;
+      width: min(620px, 84vw);
+      height: auto;
+      color: #b22222;
+      opacity: 0.07;
+      transform: rotate(-8deg);
+    }
+
+    .topline {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 2;
+      height: 6px;
+      background: linear-gradient(90deg, #8b0000 0%, #b22222 36%, #e53935 60%, #b22222 100%);
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px clamp(20px, 4vw, 40px) 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      border-radius: 14px;
+      padding: 4px 6px 4px 4px;
+      margin-left: -4px;
+    }
+
+    .brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(178, 34, 34, 0.42);
+      flex: none;
+    }
+
+    .brand__name {
+      display: inline-flex;
+      align-items: baseline;
+      font-size: 1.34rem;
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand__name .flix {
+      margin-left: 0.14em;
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .header__tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      height: 34px;
+      padding: 0 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+    }
+
+    .header__tag .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--firebrick-bright);
+      box-shadow: 0 0 12px rgba(229, 57, 53, 0.9);
+    }
+
+    .hero {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+      align-items: center;
+      gap: clamp(28px, 5vw, 64px);
+      padding: clamp(34px, 6vh, 64px) 0 clamp(28px, 4vh, 44px);
+    }
+
+    .hero__copy {
+      min-width: 0;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      height: 32px;
+      padding: 0 14px 0 11px;
+      border: 1px solid rgba(229, 57, 53, 0.42);
+      border-radius: 999px;
+      background: rgba(178, 34, 34, 0.16);
+      color: #ffb8b2;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .pill .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--firebrick-bright);
+      box-shadow: 0 0 0 0 rgba(229, 57, 53, 0.55);
+      animation: pulse 2.2s ease-out infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(229, 57, 53, 0.55); }
+      70% { box-shadow: 0 0 0 9px rgba(229, 57, 53, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(229, 57, 53, 0); }
+    }
+
+    h1 {
+      margin: 20px 0 18px;
+      font-size: clamp(2.5rem, 5.5vw, 4.5rem);
+      font-weight: 800;
+      letter-spacing: -0.048em;
+      line-height: 1.02;
+      text-wrap: balance;
+    }
+
+    h1 .grad {
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      max-width: 54ch;
+      margin: 0 0 30px;
+      color: var(--text-2);
+      font-size: clamp(1rem, 1.45vw, 1.12rem);
+      line-height: 1.7;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      height: 48px;
+      padding: 0 22px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: -0.005em;
+      white-space: nowrap;
+      transition: transform 0.16s ease, filter 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .btn svg {
+      flex: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--gradient);
+      color: #fff;
+      box-shadow: 0 10px 28px rgba(178, 34, 34, 0.36);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      box-shadow: 0 14px 34px rgba(178, 34, 34, 0.44);
+    }
+
+    .btn-ghost {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(229, 57, 53, 0.55);
+      background: rgba(178, 34, 34, 0.14);
+    }
+
+    .links {
+      display: grid;
+      gap: 10px;
+      max-width: 560px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: rgba(255, 255, 255, 0.028);
+      transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s ease;
+    }
+
+    .link-card:hover {
+      border-color: rgba(229, 57, 53, 0.45);
+      background: rgba(178, 34, 34, 0.1);
+      transform: translateY(-1px);
+    }
+
+    .link-card__icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: rgba(178, 34, 34, 0.18);
+      color: #f0685f;
+      flex: none;
+    }
+
+    .link-card__text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      line-height: 1.35;
+    }
+
+    .link-card__text strong {
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .link-card__text span {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    .link-card__arrow {
+      margin-left: auto;
+      color: var(--faint);
+      flex: none;
+      transition: color 0.16s ease, transform 0.16s ease;
+    }
+
+    .link-card:hover .link-card__arrow {
+      color: #f0685f;
+      transform: translate(1px, -1px);
+    }
+
+    /* Cartão visual lateral */
+    .stage {
+      position: relative;
+      min-width: 0;
+    }
+
+    .stage__card {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      padding: 28px;
+      background:
+        radial-gradient(420px 260px at 84% 0%, rgba(229, 57, 53, 0.26), transparent 68%),
+        linear-gradient(160deg, #171414 0%, #0e0d0d 100%);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    .stage__card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+      background-size: 36px 36px;
+      -webkit-mask-image: radial-gradient(circle at 70% 20%, #000, transparent 78%);
+      mask-image: radial-gradient(circle at 70% 20%, #000, transparent 78%);
+      pointer-events: none;
+    }
+
+    .stage__rings {
+      position: absolute;
+      top: -70px;
+      right: -70px;
+      width: 260px;
+      height: 260px;
+      color: #e53935;
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .stage__top {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .stage__brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .stage__brand::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--firebrick-bright);
+    }
+
+    .stage__code {
+      font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace;
+      font-size: 0.72rem;
+      color: var(--faint);
+      letter-spacing: 0.04em;
+    }
+
+    .stage__mark {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 0 6px;
+    }
+
+    .stage__logo {
+      width: clamp(128px, 15vw, 164px);
+      height: auto;
+      border-radius: 36px;
+      box-shadow: 0 28px 64px rgba(139, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+
+    .stage__title {
+      position: relative;
+      margin: 24px 0 6px;
+      text-align: center;
+      font-size: clamp(1.7rem, 2.4vw, 2.05rem);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+
+    .stage__title .flix {
+      background: var(--gradient-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .stage__sub {
+      position: relative;
+      margin: 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .stage__soon {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 26px;
+      padding: 13px 16px;
+      border: 1px solid rgba(229, 57, 53, 0.34);
+      border-radius: 14px;
+      background: rgba(178, 34, 34, 0.14);
+    }
+
+    .stage__soon span:first-child {
+      color: #ffb8b2;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .stage__soon span:last-child {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--text);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .stage__soon i {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--firebrick-bright);
+      box-shadow: 0 0 12px rgba(229, 57, 53, 0.9);
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--faint);
+      font-size: 0.82rem;
+    }
+
+    .footer a {
+      color: var(--muted);
+      transition: color 0.15s ease;
+    }
+
+    .footer a:hover {
+      color: #f0685f;
+    }
+
+    .footer__right {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .footer__dot {
+      color: var(--border-strong);
+    }
+
+    @media (max-width: 920px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+        padding-top: 36px;
       }
-    </script>
-    <script type="module" src="/assets/js/app.js"></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <div id="app">
-      <div class="boot-screen" role="status" aria-live="polite">
-        <div class="boot-screen__glow" aria-hidden="true"></div>
-        <img class="boot-screen__logo" src="/favicon.svg" alt="" width="86" height="86">
-        <div class="boot-screen__brand"><span class="brand__fenix">Fênix</span><span class="brand__tube">Tube</span></div>
-        <div class="boot-screen__loading"><span class="spinner" aria-hidden="true"></span><span>Acendendo o Fênix Tube...</span></div>
+      .stage {
+        max-width: 480px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .lead {
+        max-width: 62ch;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .wrap {
+        padding-top: 20px;
+        padding-bottom: 18px;
+      }
+
+      .header__tag {
+        height: 30px;
+        padding: 0 10px;
+        font-size: 0.72rem;
+      }
+
+      .hero {
+        padding-top: 28px;
+        gap: 30px;
+      }
+
+      h1 {
+        margin: 16px 0 14px;
+      }
+
+      .lead {
+        margin-bottom: 24px;
+      }
+
+      .actions {
+        gap: 10px;
+        margin-bottom: 26px;
+      }
+
+      .btn {
+        height: 46px;
+        padding: 0 18px;
+        font-size: 0.9rem;
+      }
+
+      .actions .btn {
+        flex: 1 1 100%;
+      }
+
+      .stage__card {
+        padding: 22px;
+        border-radius: 24px;
+      }
+
+      .footer {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+
+  <div class="backdrop" aria-hidden="true">
+    <div class="backdrop__grid"></div>
+    <div class="backdrop__glow"></div>
+    <svg class="backdrop__flame" viewBox="0 0 64 64" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+      <path d="M33 6.5c1.4 7.4 11.7 12.7 11.7 25.7 0 12.6-6.2 24-17.3 25.3C18.8 56.2 14 48.6 14 39.4c0-6.5 3.4-10.8 8-15.4.3 4.6 2.2 7.6 5.2 9.5C26.5 24 29.4 14.4 33 6.5Z"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <header class="header">
+      <a class="brand" href="/" aria-label="Fênix Flix — página inicial">
+        <img src="/favicon.svg" alt="" width="40" height="40">
+        <span class="brand__name"><span>Fênix</span><span class="flix">Flix</span></span>
+      </a>
+      <span class="header__tag"><span class="dot" aria-hidden="true"></span>fenixflix.github.io</span>
+    </header>
+
+    <main class="hero">
+      <div class="hero__copy">
+        <span class="pill"><span class="pulse" aria-hidden="true"></span>Em breve</span>
+        <h1>O novo site da <span class="grad">Fênix Flix</span> está chegando.</h1>
+        <p class="lead">
+          Estamos preparando um novo lar para a Fênix Flix. Enquanto isso, assista aos nossos vídeos no
+          Fênix Tube ou conheça o add-on Fênix Flix para Kodi — os dois já estão no ar.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="https://fenixtube.github.io/">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4c0 1 1.1 1.6 1.9 1l11-7.2c.7-.5.7-1.5 0-2l-11-7.2C8.1 3.2 7 3.8 7 4.8Z"/></svg>
+            Visitar o Fênix Tube
+          </a>
+          <a class="btn btn-ghost" href="/team-fenix/">
+            Add-on Fênix Flix
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
+
+        <div class="links">
+          <a class="link-card" href="https://fenixtube.github.io/">
+            <span class="link-card__icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9.2 4.5 2.8-4.5 2.8Z" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="link-card__text">
+              <strong>Fênix Tube</strong>
+              <span>Vídeos, tutoriais e novidades do canal</span>
+            </span>
+            <svg class="link-card__arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+
+          <a class="link-card" href="/team-fenix/">
+            <span class="link-card__icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 7.2v9.6L12 21l8-4.2V7.2L12 3Z"/><path d="m4.3 7.3 7.7 4 7.7-4"/><path d="M12 11.3V21"/></svg>
+            </span>
+            <span class="link-card__text">
+              <strong>Add-on Fênix Flix para Kodi</strong>
+              <span>Repositório Team Fênix · instalação e atualizações</span>
+            </span>
+            <svg class="link-card__arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+          </a>
+        </div>
       </div>
-    </div>
 
-    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
-    <div id="modal-root"></div>
+      <aside class="stage" aria-label="Fênix Flix — em breve">
+        <div class="stage__card">
+          <svg class="stage__rings" viewBox="0 0 260 260" fill="none" stroke="currentColor" aria-hidden="true">
+            <circle cx="130" cy="130" r="70" stroke-opacity=".28" stroke-width="1.5"/>
+            <circle cx="130" cy="130" r="98" stroke-opacity=".2" stroke-width="1.5" stroke-dasharray="3 11"/>
+            <circle cx="130" cy="130" r="126" stroke-opacity=".12" stroke-width="1.2"/>
+          </svg>
 
-    <noscript>
-      <div class="noscript">
-        <img src="/favicon.svg" alt="" width="64" height="64">
-        <h1>Fênix Tube</h1>
-        <p>Este site precisa de JavaScript ativado para exibir os vídeos e o player. Ative o JavaScript no seu navegador e recarregue a página.</p>
-      </div>
-    </noscript>
+          <div class="stage__top">
+            <span class="stage__brand">Fênix Flix</span>
+            <span class="stage__code">em breve</span>
+          </div>
 
-    <!--
-      Fênix Tube — site estático (GitHub Pages).
-      Conteúdo: /data/content.json · Publicação: /studio (token do GitHub fica somente no navegador).
-    -->
-  </body>
+          <div class="stage__mark">
+            <img class="stage__logo" src="/favicon.svg" alt="Símbolo da Fênix Flix" width="164" height="164">
+          </div>
+
+          <div class="stage__title">Fênix <span class="flix">Flix</span></div>
+          <p class="stage__sub">O melhor do cinema e do entretenimento, em um novo endereço.</p>
+
+          <div class="stage__soon">
+            <span>Novo site</span>
+            <span><i aria-hidden="true"></i>Em construção</span>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Fênix Flix. Todos os direitos reservados.</span>
+      <span class="footer__right">
+        <a href="https://fenixtube.github.io/">Fênix Tube</a>
+        <span class="footer__dot" aria-hidden="true">·</span>
+        <a href="/team-fenix/">Add-on Fênix Flix</a>
+        <span class="footer__dot" aria-hidden="true">·</span>
+        <a href="https://github.com/fenixflix" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </span>
+    </footer>
+  </div>
+</body>
 </html>
