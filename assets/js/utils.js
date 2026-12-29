@@ -357,11 +357,11 @@ function wrapSvgText(text, maxChars, maxLines) {
 }
 
 const FALLBACK_PALETTES = [
-  ['#230a08', '#7a1d10', '#ff6a1a', '#ffd08a'],
+  ['#1c0808', '#6b1010', '#b22222', '#ffb8b2'],
   ['#170a2a', '#4c1d95', '#c026d3', '#f5c2ff'],
   ['#061a2b', '#0c4a6e', '#0ea5e9', '#bae6fd'],
   ['#071f17', '#065f46', '#10b981', '#bbf7d0'],
-  ['#221305', '#7c4a06', '#f59e0b', '#fde68a'],
+  ['#1e1206', '#6b3b10', '#d19a3c', '#ffe7b8'],
 ];
 
 /** Miniatura SVG gerada quando o vídeo não tem capa. */

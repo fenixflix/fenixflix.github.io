@@ -5,38 +5,40 @@
 :root,
 html[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #0a0a0e;
-  --surface: #121218;
-  --surface-2: #1a1a23;
-  --surface-3: #252531;
-  --surface-hover: #1e1e29;
-  --seg-active: #2a2a37;
+  /* Tema Firebrick — paleta do add-on Fênix Flix */
+  --bg: #090909;
+  --surface: #131313;
+  --surface-2: #1b1b1b;
+  --surface-3: #2a2a2a;
+  --surface-hover: #222222;
+  --seg-active: #303030;
   --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.17);
-  --text: #f5f5f8;
-  --text-2: #c9c9d5;
-  --muted: #9999ac;
-  --faint: #727286;
-  --accent: #ff5a2a;
-  --accent-text: #ff8a5c;
-  --accent-soft: rgba(255, 90, 42, 0.14);
-  --accent-soft-strong: rgba(255, 90, 42, 0.24);
-  --gradient: linear-gradient(135deg, #ff3b2f 0%, #ff7a18 55%, #ffb020 100%);
-  --gradient-text: linear-gradient(135deg, #ff9d4f 0%, #ffd166 100%);
-  --danger: #ff7575;
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --text: #ffffff;
+  --text-2: #d0d0d0;
+  --muted: #a3a3a3;
+  --faint: #7a7a7a;
+  --accent: #b22222;
+  --accent-bright: #e53935;
+  --accent-text: #f0685f;
+  --accent-soft: rgba(178, 34, 34, 0.18);
+  --accent-soft-strong: rgba(178, 34, 34, 0.3);
+  --gradient: linear-gradient(135deg, #d33834 0%, #b22222 55%, #8b0000 100%);
+  --gradient-text: linear-gradient(135deg, #ff9a93 0%, #ee5a52 48%, #d33834 100%);
+  --danger: #ff8a8a;
   --danger-solid: #e5484d;
   --danger-soft: rgba(255, 107, 107, 0.13);
   --success: #3ddc97;
   --success-soft: rgba(61, 220, 151, 0.12);
   --warning: #fbbf24;
   --warning-soft: rgba(251, 191, 36, 0.12);
-  --header-bg: rgba(10, 10, 14, 0.86);
-  --overlay: rgba(3, 3, 7, 0.68);
-  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.24);
-  --shadow-md: 0 16px 42px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.58);
-  --page-glow: radial-gradient(1200px 620px at 82% -12%, rgba(255, 100, 30, 0.09), transparent 62%),
-    radial-gradient(900px 520px at -10% 112%, rgba(255, 60, 60, 0.055), transparent 60%);
+  --header-bg: rgba(9, 9, 9, 0.88);
+  --overlay: rgba(5, 2, 2, 0.72);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 16px 42px rgba(0, 0, 0, 0.44);
+  --shadow-lg: 0 28px 72px rgba(0, 0, 0, 0.62);
+  --page-glow: radial-gradient(1200px 620px at 82% -12%, rgba(178, 34, 34, 0.22), transparent 62%),
+    radial-gradient(900px 520px at -10% 112%, rgba(139, 0, 0, 0.14), transparent 60%);
   --focus-ring: 0 0 0 3px var(--accent-soft);
 
   --header-h: 64px;
@@ -50,23 +52,24 @@ html[data-theme="dark"] {
 
 html[data-theme="light"] {
   color-scheme: light;
-  --bg: #f5f5f8;
+  --bg: #f4f4f5;
   --surface: #ffffff;
-  --surface-2: #eef0f4;
-  --surface-3: #e2e5ec;
-  --surface-hover: #e8eaf0;
+  --surface-2: #ececee;
+  --surface-3: #dedee2;
+  --surface-hover: #e6e6e9;
   --seg-active: #ffffff;
-  --border: rgba(15, 23, 42, 0.09);
-  --border-strong: rgba(15, 23, 42, 0.19);
-  --text: #15151d;
-  --text-2: #3c3c4c;
-  --muted: #656579;
-  --faint: #8a8a9d;
-  --accent: #f2511f;
-  --accent-text: #c53a12;
-  --accent-soft: rgba(242, 81, 31, 0.1);
-  --accent-soft-strong: rgba(242, 81, 31, 0.17);
-  --gradient-text: linear-gradient(135deg, #d63b10 0%, #e0740b 100%);
+  --border: rgba(15, 15, 20, 0.09);
+  --border-strong: rgba(15, 15, 20, 0.19);
+  --text: #151517;
+  --text-2: #3d3d42;
+  --muted: #66666e;
+  --faint: #8c8c94;
+  --accent: #b22222;
+  --accent-bright: #c62828;
+  --accent-text: #9b1c1c;
+  --accent-soft: rgba(178, 34, 34, 0.1);
+  --accent-soft-strong: rgba(178, 34, 34, 0.18);
+  --gradient-text: linear-gradient(135deg, #c62828 0%, #8b0000 100%);
   --danger: #c62c38;
   --danger-solid: #d93a42;
   --danger-soft: rgba(214, 45, 57, 0.09);
@@ -74,12 +77,12 @@ html[data-theme="light"] {
   --success-soft: rgba(11, 137, 85, 0.1);
   --warning: #a66400;
   --warning-soft: rgba(230, 155, 20, 0.15);
-  --header-bg: rgba(245, 245, 248, 0.88);
-  --overlay: rgba(15, 15, 28, 0.42);
-  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.07);
-  --shadow-md: 0 16px 40px rgba(15, 23, 42, 0.11);
-  --shadow-lg: 0 28px 70px rgba(15, 23, 42, 0.2);
-  --page-glow: radial-gradient(1100px 560px at 85% -12%, rgba(255, 110, 40, 0.1), transparent 62%);
+  --header-bg: rgba(244, 244, 245, 0.9);
+  --overlay: rgba(15, 10, 10, 0.42);
+  --shadow-sm: 0 4px 14px rgba(15, 15, 20, 0.07);
+  --shadow-md: 0 16px 40px rgba(15, 15, 20, 0.11);
+  --shadow-lg: 0 28px 70px rgba(15, 15, 20, 0.2);
+  --page-glow: radial-gradient(1100px 560px at 85% -12%, rgba(178, 34, 34, 0.12), transparent 62%);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -160,7 +163,7 @@ button:disabled {
 }
 
 ::selection {
-  background: rgba(255, 106, 26, 0.32);
+  background: rgba(178, 34, 34, 0.42);
   color: var(--text);
 }
 
@@ -247,7 +250,7 @@ code {
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  box-shadow: 0 4px 14px rgba(255, 90, 42, 0.32);
+  box-shadow: 0 4px 14px rgba(178, 34, 34, 0.4);
   flex: none;
 }
 
@@ -327,14 +330,14 @@ code {
 .btn-primary {
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 10px 26px rgba(255, 90, 42, 0.28);
+  box-shadow: 0 10px 26px rgba(178, 34, 34, 0.34);
 }
 
 .btn-primary:hover {
   color: #fff;
   filter: brightness(1.07);
   transform: translateY(-1px);
-  box-shadow: 0 14px 32px rgba(255, 90, 42, 0.36);
+  box-shadow: 0 14px 32px rgba(178, 34, 34, 0.42);
 }
 
 .btn-primary:active {
@@ -440,7 +443,7 @@ code {
 .badge-demo {
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 4px 12px rgba(255, 90, 42, 0.28);
+  box-shadow: 0 4px 12px rgba(139, 0, 0, 0.36);
 }
 
 .badge-category {
@@ -1486,7 +1489,7 @@ a.badge-category:hover {
   width: min(680px, 110vw);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 106, 26, 0.2), transparent 62%);
+  background: radial-gradient(circle, rgba(178, 34, 34, 0.26), transparent 62%);
   transform: translate(-50%, -58%);
   pointer-events: none;
 }
@@ -1496,7 +1499,7 @@ a.badge-category:hover {
   width: 86px;
   height: 86px;
   border-radius: 25px;
-  box-shadow: 0 20px 50px rgba(255, 90, 42, 0.3);
+  box-shadow: 0 20px 50px rgba(178, 34, 34, 0.38);
 }
 
 .boot-screen__brand {

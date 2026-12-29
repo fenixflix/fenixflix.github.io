@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fênix Flix">
   <defs>
     <linearGradient id="av-bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ff2b2b"/>
-      <stop offset=".52" stop-color="#ff6a1a"/>
-      <stop offset="1" stop-color="#ffb21e"/>
+      <stop offset="0" stop-color="#e53935"/>
+      <stop offset=".52" stop-color="#b22222"/>
+      <stop offset="1" stop-color="#7a0f0f"/>
     </linearGradient>
     <linearGradient id="av-flame" x1="32" y1="8" x2="32" y2="56" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="1" stop-color="#fff1df"/>
+      <stop offset="1" stop-color="#ffecec"/>
     </linearGradient>
     <linearGradient id="av-cut" x1="24" y1="26" x2="44" y2="44" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#d92d14"/>
-      <stop offset="1" stop-color="#b81f0c"/>
+      <stop offset="0" stop-color="#7a0f0f"/>
+      <stop offset="1" stop-color="#4a0808"/>
     </linearGradient>
   </defs>
   <circle cx="32" cy="32" r="32" fill="url(#av-bg)"/>

@@ -5,7 +5,7 @@
 export const CONFIG = Object.freeze({
   siteName: 'Fênix Tube',
   tagline: 'Vídeos que acendem.',
-  version: '1.0.0',
+  version: '1.1.0',
 
   owner: 'fenixflix',
   repo: 'fenixflix.github.io',

@@ -1,10 +1,10 @@
 # Fênix Tube
 
 Site de vídeos estático do canal **Fênix Flix**, publicado no GitHub Pages em
-**[fenixflix.github.io](https://fenixflix.github.io/)**. O visual é inspirado em
-sites de vídeo como o YouTube, com tema escuro por padrão, tema claro opcional e
-um **Estúdio** no próprio navegador para publicar, editar e excluir vídeos sem
-precisar mexer em código.
+**[fenixflix.github.io](https://fenixflix.github.io/)**. O visual usa o **tema
+Firebrick** (inspirado no add-on Fênix Flix), com tema escuro por padrão, tema
+claro opcional e um **Estúdio** no próprio navegador para publicar, editar e
+excluir vídeos sem precisar mexer em código.
 
 - Site: https://fenixflix.github.io/
 - Repositório: https://github.com/fenixflix/fenixflix.github.io
