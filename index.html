@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Fênix Tube — Vídeos que acendem</title>
+    <meta name="description" content="Fênix Tube — o canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
+    <meta name="author" content="Fênix Flix">
+    <meta name="theme-color" content="#0b0b0f">
+    <meta name="color-scheme" content="dark light">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fênix Tube">
+    <meta property="og:title" content="Fênix Tube — Vídeos que acendem">
+    <meta property="og:description" content="O canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
+    <meta property="og:url" content="https://fenixflix.github.io/">
+    <meta property="og:image" content="https://fenixflix.github.io/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Fênix Tube — Vídeos que acendem.">
+    <meta property="og:locale" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Fênix Tube — Vídeos que acendem">
+    <meta name="twitter:description" content="O canal de vídeos de Fênix Flix. Tutoriais, novidades e vídeos especiais em um só lugar.">
+    <meta name="twitter:image" content="https://fenixflix.github.io/assets/og-image.png">
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/public.css">
+    <link rel="stylesheet" href="/assets/css/studio.css">
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('ft_theme');
+          document.documentElement.dataset.theme = theme === 'light' ? 'light' : 'dark';
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Fênix Tube",
+        "url": "https://fenixflix.github.io/",
+        "description": "O canal de vídeos de Fênix Flix.",
+        "inLanguage": "pt-BR",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://fenixflix.github.io/resultados?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    </script>
+    <script type="module" src="/assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <div id="app">
+      <div class="boot-screen" role="status" aria-live="polite">
+        <div class="boot-screen__glow" aria-hidden="true"></div>
+        <img class="boot-screen__logo" src="/favicon.svg" alt="" width="86" height="86">
+        <div class="boot-screen__brand"><span class="brand__fenix">Fênix</span><span class="brand__tube">Tube</span></div>
+        <div class="boot-screen__loading"><span class="spinner" aria-hidden="true"></span><span>Acendendo o Fênix Tube...</span></div>
+      </div>
+    </div>
+
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+    <div id="modal-root"></div>
+
+    <noscript>
+      <div class="noscript">
+        <img src="/favicon.svg" alt="" width="64" height="64">
+        <h1>Fênix Tube</h1>
+        <p>Este site precisa de JavaScript ativado para exibir os vídeos e o player. Ative o JavaScript no seu navegador e recarregue a página.</p>
+      </div>
+    </noscript>
+
+    <!--
+      Fênix Tube — site estático (GitHub Pages).
+      Conteúdo: /data/content.json · Publicação: /studio (token do GitHub fica somente no navegador).
+    -->
+  </body>
+</html>
